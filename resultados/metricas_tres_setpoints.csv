@@ -1,0 +1,4 @@
+caso;setpoint_C;tempo_acomodacao_s;sobressinal_C;erro_regime_C;valor_final_C
+SP1;22.00;7.00;0.93;-0.93;22.93
+SP2;28.00;25.00;0.00;0.00;28.00
+SP3;34.00;78.00;0.00;0.93;33.07
